@@ -27,7 +27,6 @@ const Timeline = () => {
       </div>
 
       <div className="grid md:grid-cols-2 gap-10">
-        {/* Timeline (Left Side) */}
         <div className="space-y-6">
           <h3 className="text-xl font-semibold flex items-center gap-2"><FiBriefcase className="text-indigo-600" /> Professional Experience</h3>
           <div className="border-l-2 border-indigo-200 dark:border-slate-700 ml-3 pl-6 space-y-8">
@@ -39,7 +38,6 @@ const Timeline = () => {
                 viewport={{ once: true }}
                 className="relative glass-panel p-6 space-y-3"
               >
-                {/* Dot indicator on timeline line */}
                 <div className="absolute w-4 h-4 bg-indigo-600 rounded-full -left-[31px] top-7 border-4 border-white dark:border-slate-900"></div>
                 <div className="flex justify-between items-start flex-wrap gap-2">
                   <div>
@@ -54,7 +52,6 @@ const Timeline = () => {
           </div>
         </div>
 
-        {/* Skills (Right Side) */}
         <div className="space-y-6">
           <h3 className="text-xl font-semibold flex items-center gap-2"><FiCode className="text-indigo-600" /> Tech Stack</h3>
           <div className="glass-panel p-6 space-y-6">
