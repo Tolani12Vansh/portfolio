@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+  @apply bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-slate-900 dark:to-slate-800 text-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-300;
+}
+
+.glass-panel {
+  @apply bg-white/30 dark:bg-slate-800/40 backdrop-blur-md border border-white/20 dark:border-slate-700/50 shadow-xl rounded-2xl;
+}
